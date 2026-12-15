@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "a2ui-surface-stream-validator"
+version = "0.1.0"
+description = "Validates A2UI v0.9 surfaceUpdate, dataModelUpdate, beginRendering, and deleteSurface JSONL event streams against registered component catalogs and data bindings"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+a2ui-surface-stream-validator = "a2ui_surface_stream_validator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["a2ui_surface_stream_validator*"]
